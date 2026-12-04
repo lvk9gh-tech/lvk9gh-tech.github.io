@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lvk9gh-tech.github.io/sitemap.xml
